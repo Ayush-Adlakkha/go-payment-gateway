@@ -1,0 +1,13 @@
+{
+  "env": "LOCAL",
+  "providerA": {
+    "api_key": "test-key-a",
+    "base_url": "https://api.provider-a.com",
+    "time_out": 30
+  },
+  "providerB": {
+    "api_key": "test-key-b",
+    "base_url": "https://api.provider-b.com",
+    "time_out": 30
+  }
+}
